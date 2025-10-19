@@ -1,0 +1,3 @@
+Welcome to the hello wiki!
+right now i am trying to make a bot that can do anything you ask it like an ai when you ask it a question it tell you the answer or anything like that but i am trying to change the world so i want to make a bot that has it,S OWN CLOUD server and it will do what ever you ask it like if you want it to play fornite or anyother game it will play for you and get you max rank or other things you want in game or you can make it so it will take your zoom meetings or any chat . this bit will work forver untill the cloud server is alive 
+ 
